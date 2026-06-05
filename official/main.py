@@ -37,7 +37,7 @@ def predict(degree, year):
 def get_degree(degree):
     try:
         deg    = DegreeModule.Degree(degree)
-        series = regression.data[deg.value]
+        series = regression.data[deg.value]*1000
 
         first       = series.iloc[0]
         last        = series.iloc[-1]
